@@ -574,7 +574,7 @@ if uploaded_file is not None:
         # =========================
         st.markdown("""
         <div class='card'>
-        <div class='section-title'>📊 Tabel Hasil Peramalan Penjualan Air Minum Dalam Kemasan</div>
+        <div class='section-title'>📊 Tabel Hasil Peramalan Obat</div>
         """, unsafe_allow_html=True)
 
         tampil_df = final_df.copy()
